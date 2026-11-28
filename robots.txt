@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hurghadatrips.github.io/hurghada-trips/sitemap.xml
