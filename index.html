@@ -6,7 +6,14 @@
 <meta name="google-site-verification" content="Mc5El-7uswLSpAYMAzCCCXCAYaO9NhSwLKZ34-XNnsU" />
 <meta name="color-scheme" content="light dark" />
 <meta name="description" content="Hurghada Trips — Red Sea boat trips, island days, diving, Luxor, Cairo and desert safaris from Hurghada. Book on WhatsApp, pay 24 hours before your trip." />
-<link rel="icon" href="data:," />
+<link rel="icon" href="./icons/icon-192.png" />
+<link rel="manifest" href="./manifest.json" />
+<meta name="theme-color" content="#076a7d" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Hurghada Trips" />
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
 <title>Hurghada Trips — Sea, Island, Luxor, Cairo & Safari Tours</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1008,6 +1015,13 @@ document.querySelectorAll(".lang-switch button").forEach(function(b){
   var nav = (navigator.language || "en").slice(0,2).toLowerCase();
   setLang(["en","ar","de","ru"].indexOf(nav) >= 0 ? nav : "en");
 })();
+</script>
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('./sw.js').catch(function () {});
+  });
+}
 </script>
 </body>
 </html>
