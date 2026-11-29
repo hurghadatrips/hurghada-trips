@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.hurghadatrips.app",
+      "sha256_cert_fingerprints": [
+        "20:4E:82:D7:1C:00:84:5E:F0:8B:E5:0C:BE:85:13:93:7D:49:09:26:6C:FC:EA:A7:D4:37:06:CB:59:4D:2D:BA"
+      ]
+    }
+  }
+]
