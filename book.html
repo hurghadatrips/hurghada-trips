@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Book — Hurghada Trips</title>
+<meta name="description" content="Book your Hurghada trip on WhatsApp — Hurghada Trips.">
+<script>
+(function () {
+  var trips = {
+    'orange-bay-semi': 'Orange Bay & Semi-Submarine',
+    'hula-hula': 'Hula Hula Island',
+    'diving': 'Diving Tour',
+    'luxor': 'Luxor Day Trip',
+    'speedboat': 'Private Speedboat',
+    'glass-boat': 'Glass Boat',
+    'orange-bay': 'Orange Bay Trip',
+    'cairo': 'Cairo Day Trip',
+    'family-safari': 'Family Safari',
+    'super-safari': 'Super Safari'
+  };
+  var p = new URLSearchParams(location.search);
+  var t = trips[p.get('trip')] || null;
+  var msg = t
+    ? 'Hi Hurghada Trips! I would like to book the ' + t + ' trip.'
+    : 'Hi Hurghada Trips! I would like more info about your trips.';
+  location.replace('https://wa.me/201002468391?text=' + encodeURIComponent(msg));
+})();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;text-align:center;padding:40px 20px;color:#024961;">
+<h1>Hurghada Trips</h1>
+<p>Opening WhatsApp to book your trip…</p>
+<p><a href="https://wa.me/201002468391" style="color:#076a7d;">Tap here if you are not redirected</a></p>
+</body>
+</html>
